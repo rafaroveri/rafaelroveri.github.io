@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rafael Roveri — Resume</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <div class="noise"></div>
+
+  <!-- Language toggle -->
+  <button class="lang-toggle" id="langToggle" aria-label="Switch language">
+    <img class="lang-flag" src="https://flagcdn.com/w40/br.png" alt="PT" />
+  </button>
+
+  <main class="resume">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <div class="profile-photo-wrapper">
+        <img src="foto3x4.png" alt="Rafael Roveri" class="profile-photo" />
+        <div class="photo-ring"></div>
+      </div>
+
+      <div class="sidebar-name">
+        <span class="first-name">Rafael</span>
+        <span class="last-name">Roveri</span>
+      </div>
+      <p class="sidebar-title" data-i18n="sidebar.title">Software Developer II</p>
+
+      <div class="divider"></div>
+
+      <section class="sidebar-section">
+        <h3 class="sidebar-heading" data-i18n="sidebar.contact">Contact</h3>
+        <ul class="contact-list">
+          <li>
+            <span class="icon">📍</span>
+            <span data-i18n="contact.location">Goiânia, GO — Brazil</span>
+          </li>
+          <li>
+            <span class="icon">📱</span>
+            <a href="tel:+5562981131981">+55 62 98113-1981</a>
+          </li>
+          <li>
+            <span class="icon">✉️</span>
+            <a href="mailto:rafaelrcm2001@gmail.com">rafaelrcm2001@gmail.com</a>
+          </li>
+          <li>
+            <span class="icon">🔗</span>
+            <a href="https://www.linkedin.com/in/rafaelroveri-528a13250" target="_blank">linkedin.com/in/rafaelroveri</a>
+          </li>
+        </ul>
+      </section>
+
+      <div class="divider"></div>
+
+      <section class="sidebar-section">
+        <h3 class="sidebar-heading" data-i18n="sidebar.techstack">Tech Stack</h3>
+        <div class="skill-group">
+          <span class="skill-label" data-i18n="skill.languages">Languages</span>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">C#</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">Java</span>
+            <span class="tag">Visual Basic</span>
+            <span class="tag">SQL</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <span class="skill-label" data-i18n="skill.testing">Testing & Automation</span>
+          <div class="tags">
+            <span class="tag">Robot Framework</span>
+            <span class="tag">Playwright</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <span class="skill-label" data-i18n="skill.frontend">Frontend</span>
+          <div class="tags">
+            <span class="tag">HTML5</span>
+            <span class="tag">CSS3</span>
+            <span class="tag">Flexbox</span>
+            <span class="tag">CSS Grid</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <span class="skill-label" data-i18n="skill.databases">Databases</span>
+          <div class="tags">
+            <span class="tag">PostgreSQL</span>
+            <span class="tag">SQL Server</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <span class="skill-label" data-i18n="skill.tools">Tools & Workflow</span>
+          <div class="tags">
+            <span class="tag">Azure DevOps</span>
+            <span class="tag">Scrum</span>
+            <span class="tag">Git</span>
+          </div>
+        </div>
+      </section>
+
+      <div class="divider"></div>
+
+      <section class="sidebar-section">
+        <h3 class="sidebar-heading" data-i18n="sidebar.certifications">Certifications</h3>
+        <ul class="cert-list">
+          <li data-i18n="cert.1">C# — Complete Course: Basic to Advanced</li>
+          <li data-i18n="cert.2">HTML5 &amp; CSS3 — Forms &amp; Tables</li>
+          <li data-i18n="cert.3">HTTP — Understanding the Web Under the Hood</li>
+          <li data-i18n="cert.4">CSS Flexbox — Element Positioning</li>
+          <li data-i18n="cert.5">CSS Grid — Simplifying Layouts</li>
+        </ul>
+      </section>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <div class="content">
+
+      <header class="hero">
+        <div class="hero-text">
+          <h1 class="hero-name">Rafael <span class="accent">Roveri</span></h1>
+          <p class="hero-roles">
+            <span data-i18n="hero.role1">Software Developer</span>
+            <span class="dot">·</span>
+            <span data-i18n="hero.role2">Backend Engineer</span>
+            <span class="dot">·</span>
+            <span data-i18n="hero.role3">Systems Analyst</span>
+          </p>
+        </div>
+      </header>
+
+      <section class="section" id="about">
+        <h2 class="section-title"><span class="section-num">01</span> <span data-i18n="section.about">About</span></h2>
+        <p class="about-text" data-i18n-html="about.text">
+          I'm a Software Developer focused on backend development and system integrations.
+          Currently at <strong>Senior Mega</strong>, I build APIs for the <strong>UAU ERP</strong>, work on
+          integration workflows using <strong>Senior Connect</strong>, and develop direct integrations between
+          UAU and banks like <strong>Santander</strong>, <strong>Banco ABC</strong>, and <strong>ASA</strong>.
+          I enjoy solving practical problems and delivering solutions that are actually used in production.
+        </p>
+      </section>
+
+      <section class="section" id="experience">
+        <h2 class="section-title"><span class="section-num">02</span> <span data-i18n="section.experience">Experience</span></h2>
+
+        <div class="timeline">
+
+          <div class="timeline-item" data-index="0">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="card-header">
+                <div>
+                  <h3 class="job-title" data-i18n="job1.title">Software Developer II</h3>
+                  <p class="company">Senior Mega</p>
+                </div>
+                <div class="card-meta">
+                  <span class="badge current" data-i18n="badge.current">Current</span>
+                  <span class="period" data-i18n="job1.period">Mar 2025 — Present</span>
+                  <span class="location" data-i18n="job1.location">Itu, SP — Brazil · Remote</span>
+                </div>
+              </div>
+              <ul class="card-bullets">
+                <li data-i18n-html="job1.b1">Developed and delivered new <strong>REST APIs</strong> for the <strong>UAU ERP</strong> system, expanding its integration capabilities.</li>
+                <li data-i18n-html="job1.b2">Worked on <strong>Senior Connect</strong>, an iPaaS platform with low-code tools for building integration workflows between different systems.</li>
+                <li data-i18n-html="job1.b3">Currently implementing direct integrations between <strong>UAU ERP</strong> and financial institutions, including <strong>Banco ABC</strong>, <strong>Santander</strong>, and <strong>ASA</strong>.</li>
+              </ul>
+              <div class="card-tags">
+                <span class="ctag">UAU ERP</span>
+                <span class="ctag">REST APIs</span>
+                <span class="ctag">Senior Connect</span>
+                <span class="ctag">iPaaS</span>
+                <span class="ctag" data-i18n="tag.banking">Banking Integrations</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item" data-index="1">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="card-header">
+                <div>
+                  <h3 class="job-title" data-i18n="job2.title">IT Intern — QA &amp; Automation</h3>
+                  <p class="company">Senior Globaltec S/A</p>
+                </div>
+                <div class="card-meta">
+                  <span class="period" data-i18n="job2.period">Apr 2024 — Mar 2025</span>
+                  <span class="location" data-i18n="job2.location">Goiânia, GO — Brazil</span>
+                </div>
+              </div>
+              <ul class="card-bullets">
+                <li data-i18n-html="job2.b1">Worked directly in the Quality Assurance squad, writing automated test suites using <strong>Robot Framework</strong>.</li>
+                <li data-i18n-html="job2.b2">Designed and built an automated release-notes generator using <strong>Python</strong>, <strong>Playwright</strong>, HTML, CSS, and vanilla JavaScript — now actively used by the squad.</li>
+                <li data-i18n-html="job2.b3">Gained deep knowledge of ERP business rules through the <strong>UAU</strong> system.</li>
+                <li data-i18n-html="job2.b4">Participated in Agile ceremonies (Daily, Weekly) and delivered work under <strong>Scrum</strong> methodology via <strong>Azure DevOps</strong>.</li>
+              </ul>
+              <div class="card-tags">
+                <span class="ctag">Robot Framework</span>
+                <span class="ctag">Python</span>
+                <span class="ctag">Playwright</span>
+                <span class="ctag">Azure DevOps</span>
+                <span class="ctag">ERP / UAU</span>
+                <span class="ctag">Scrum</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <section class="section" id="education">
+        <h2 class="section-title"><span class="section-num">03</span> <span data-i18n="section.education">Education</span></h2>
+        <div class="edu-card">
+          <div class="edu-icon">🎓</div>
+          <div class="edu-body">
+            <h3 class="edu-degree" data-i18n="edu.degree">Technologist in Systems Analysis &amp; Development</h3>
+            <p class="edu-school">Pontifícia Universidade Católica de Goiás — PUC Goiás</p>
+            <span class="edu-period">2021 — 2025</span>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
